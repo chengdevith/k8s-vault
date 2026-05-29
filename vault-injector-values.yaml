@@ -1,0 +1,10 @@
+global:
+  enabled: true
+  externalVaultAddr: https://vault.autonomous-istad.com
+
+server:
+  enabled: false
+
+injector:
+  enabled: true
+  externalVaultAddr: https://vault.autonomous-istad.com
